@@ -25,7 +25,9 @@ export default defineConfig({
       { text: 'Projects', link: '/projects/' },
       { text: 'Licensing', link: '/licensing/' },
       { text: 'Awards', link: '/awards/' },
-      { text: 'Large Projects', link: '/large-projects/requirements' }
+      { text: 'Large Projects', link: '/large-projects/requirements' },
+      { text: 'Sponsor', link: '/sponsor/' },
+      { text: 'Privacy', link: '/privacy/' }
     ],
     sidebar: {
       '/join/': [
@@ -110,6 +112,18 @@ export default defineConfig({
         {
           text: 'Community',
           items: [{ text: 'Code of Conduct', link: '/community/code-of-conduct' }]
+        }
+      ],
+      '/privacy/': [
+        {
+          text: 'Legal',
+          items: [{ text: 'Privacy Policy', link: '/privacy/' }]
+        }
+      ],
+      '/sponsor/': [
+        {
+          text: 'Sponsor',
+          items: [{ text: 'Sponsorship', link: '/sponsor/' }]
         }
       ]
     },
